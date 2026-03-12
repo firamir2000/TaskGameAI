@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.taskgame.app-mergeDebugResources-55:/values-port/values-port.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\ebano\\.gradle\\caches\\9.0.0\\transforms\\69b2d10ccab7ee3be38cb77531c65126\\transformed\\appcompat-1.6.1\\res\\values-port\\values-port.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "55",
+                        "endOffsets": "106"
+                    }
+                }
+            ]
+        }
+    ]
+}
